@@ -1,5 +1,5 @@
 ### Hi there 👋 
-🌱 I’m currently learning web development with PHP,JavaScript, HTML5 and CSS
+
 
 ![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=Eri0c&show_icons=true&theme=radical)
 [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Eri0c&layout=compact&theme=radical)](https://github.com/Eri0c/github-readme-stats)
